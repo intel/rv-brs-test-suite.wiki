@@ -1,5 +1,5 @@
 # Summary of BRS Specification Coverage
-### This page is used to track the test suite's coverage of BRS Spec. For uncovered content, the corresponding issue was created to track the status.
+### This page is used to track the test suite's coverage of BRS Spec. For uncovered content, corresponding issue was created to track the status.
 
 |Requirement ID|Requirements|Comments|Test ID|Test plan <img width=200/> |Relate testcase|Github issue|
 |----|----|----|----|--------|----|----|
