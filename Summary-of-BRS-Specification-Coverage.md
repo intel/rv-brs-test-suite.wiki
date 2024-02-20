@@ -2,7 +2,7 @@
 ### This page is used to track the test suite's coverage of BRS Spec. For uncovered content, corresponding issue was created to track the status.
 
 |Requirement ID|Requirements|Comments|Test ID|Test plan <img width=200/> |Relate testcase|Github issue|
-|----|----|----|----|--------|----|----|
+|----|----|----|----|----|----|----|
 |HR_010|RVA20S64 Profile [4], as BRS governs the interactions between 64-bit OS supervisor-mode software and 64-bit firmware, when employed.|Develop test case in kvm-unit-test,Andrew Jones(rv maintainer) seek out volunteers for most of the actual unit test development work. |MF_HR_010|1.Verify RVA22S64 Mandatory Base in cpuinfo.<br>2.Verify RVA22S64 Mandatory Extensions,<br>3.Verify RVA22S64 Optional Extensions.<br>4.Report status.||#[40](https://github.com/intel/rv-brs-test-suite/issues/40)|
 |SBI_010|The SBI implementation MUST conform to SBI v1.0.||||
 |SBI_020|The SBI implementation MUST implement the Hart State Management (HSM) extension.||||
