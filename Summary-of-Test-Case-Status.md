@@ -20,10 +20,10 @@ Generate based on fwts report。
 |madt|35|    |     |    |    |    |      |     |
 |method|75|    |     |    |    |    |      |     |
 |pptt|    |    |     |    |1|    |      |Patch under reviewing|
-|rsdp|1|    |     |    |    |    |      |     |
+|rsdp|    |1|     |    |    |    |github issue #[68](https://github.com/intel/rv-brs-test-suite/issues/68)|     |
 |spcr|    |    |     |    |3|    |      |Patch under reviewing|
 |xsdt|1|    |     |    |    |    |      |     |
-|Total|125|1|0|0|4|0|      |     |
+|Total|125|2|0|0|4|0|      |     |
 # Detail test status
 ## sct:
 |Category|Count|category|github issues|github issue status|Cause|Action plan|comments|owner|
