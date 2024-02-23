@@ -16,7 +16,7 @@ Generate based on fwts report。
 |----|----|----|-----|----|----|----|------|-----|
 |acpitables|9|    |     |    |    |    |SMBIOS table missing Qemu support was under review and kernel support WIP||
 |dmicheck|    |1|     |    |    |    |      |     |
-|fadt|5|    |     |    |    |    |      |     |
+|fadt|5|    |     |    |    |    |github issue #[37](https://github.com/intel/rv-brs-test-suite/issues/37)closed|     |
 |madt|35|    |     |    |    |    |      |     |
 |method|75|    |     |    |    |    |      |     |
 |pptt|    |    |     |    |1|    |      |Patch under reviewing|
