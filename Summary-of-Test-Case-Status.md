@@ -28,7 +28,7 @@ Generate based on fwts report。
 ## sct:
 |Category|Count|category|github issues|github issue status|Cause|Action plan|comments|owner|
 | -------- | -- | -------- | ---------- | -------- | ---------- | -------- | ----------------- | -------- |
-|Simple Network Protocol|16|skip|[#58](https://github.com/intel/rv-brs-test-suite/issues/58)|open|Need to add UNDI driver.|Need to add UNDI driver --Need a doc such as ""an recommend of configuration/develop plan.|Ignore these failed test case results in the test report.|intel|
+|Simple Network Protocol|16|skip|[#58](https://github.com/intel/rv-brs-test-suite/issues/58)|open|Default NIC E1000 without UNDI driver support.|Need to add UNDI driver --Need a doc such as ""an recommend of configuration/develop plan.|Ignore these failed test case results in the test report.|intel|
 |Pxe Base Code|6|skip|[#58](https://github.com/intel/rv-brs-test-suite/issues/58)|open|same with above.|Need to add UNDI driver|Ignore these failed test case results in the test report.|intel|
 |Rng Protocol|4|skip|[#59](https://github.com/intel/rv-brs-test-suite/issues/59)|open|RNG driver missing in FW.|FW Need implement a RNG driver||
 |Hash2 Services Binding|8|skip|[#67](https://github.com/intel/rv-brs-test-suite/issues/67)|open|hash2 Protocol missing.|Need to support Add hash2 protocol in  FW.||intel|
