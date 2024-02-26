@@ -28,11 +28,11 @@ Generate based on fwts report。
 ## sct:
 |Category|Count|category|github issues|github issue status|Cause|Action plan|comments|owner|
 | -------- | -- | -------- | ---------- | -------- | ---------- | -------- | ----------------- | -------- |
-|Simple Network Protocol|16|skip|[#58](https://github.com/intel/rv-brs-test-suite/issues/58)|open|Default NIC E1000 without UNDI driver support.|Need to add UNDI driver --Need a doc such as ""an recommend of configuration/develop plan.|Ignore these failed test case results in the test report.|intel|
-|Pxe Base Code|6|skip|[#58](https://github.com/intel/rv-brs-test-suite/issues/58)|open|same with above.|Need to add UNDI driver|Ignore these failed test case results in the test report.|intel|
+|Simple Network Protocol|16|skip|[#58](https://github.com/intel/rv-brs-test-suite/issues/58)|open|Default NIC E1000 without UNDI driver support.|Need to add UNDI driver --Need a doc such as ""an recommend of configuration/develop plan.|Ignore these failed test case results in the test report.|evan|
+|Pxe Base Code|6|skip|[#58](https://github.com/intel/rv-brs-test-suite/issues/58)|open|same with above.|Need to add UNDI driver|Ignore these failed test case results in the test report.|evan|
 |Rng Protocol|4|skip|[#59](https://github.com/intel/rv-brs-test-suite/issues/59)|open|RNG driver missing in FW.|FW Need implement a RNG driver||
-|Hash2 Services Binding|8|skip|[#67](https://github.com/intel/rv-brs-test-suite/issues/67)|open|hash2 Protocol missing.|Need to support Add hash2 protocol in  FW.||intel|
-|Firmware Management Protocol|2|skip|[#60](https://github.com/intel/rv-brs-test-suite/issues/60)|open|FW upgrade Funcation not implment.|Implements FW upgrade function||
+|Hash2 Services Binding|8|skip|[#67](https://github.com/intel/rv-brs-test-suite/issues/67)|open|hash2 Protocol missing.|Need to support Add hash2 protocol in  FW.||yin|
+|Firmware Management Protocol|2|skip|[#60](https://github.com/intel/rv-brs-test-suite/issues/60)|open|FW upgrade Function not implement.|Implements FW upgrade function||
 |DriverModelTest |1|not support|[#61](https://github.com/intel/rv-brs-test-suite/issues/61)|open|"EFI_COMPONENT_NAME2_PROTOCOL test makes sense to ""Not Supported""  when some device drivers which doesn't meet controller driver test. "||Ignore these failed test case results in the test report. post-process script change needed.||
 |ConsoleSupportTest|1|not support|[#62](https://github.com/intel/rv-brs-test-suite/issues/62)|open|Protocol missing|to be further debug|further debug needed||
 | PCIBusSupportTest|16|not support|[#63](https://github.com/intel/rv-brs-test-suite/issues/63)|open|Test case missing  need argument for specific pci device(16)|"Add one example for test case which need argument , and update document about this."|Add example for PCI test case failure due to missing argument for a specific PCI device.||
