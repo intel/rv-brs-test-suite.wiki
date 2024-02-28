@@ -14,8 +14,8 @@ total | 332|
 Generate based on fwts report。
 |Test|Pass|Fail|Abort|Warn|Skip|Info|Status|owner|
 |----|----|----|-----|----|----|----|------|-----|
-|acpitables|9|    |     |    |    |    |SMBIOS table missing Qemu support was under review and kernel support WIP||
-|dmicheck|    |1|     |    |    |    |      |     |
+|acpitables|9|    |     |    |    |    |||
+|dmicheck|    |1|     |    |    |    |SMBIOS table missing Qemu support was under review and kernel support WIP|     |
 |fadt|5|    |     |    |    |    |github issue #[37](https://github.com/intel/rv-brs-test-suite/issues/37)closed|     |
 |madt|35|    |     |    |    |    |      |     |
 |method|75|    |     |    |    |    |      |     |
