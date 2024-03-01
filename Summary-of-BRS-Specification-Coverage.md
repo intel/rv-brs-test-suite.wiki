@@ -44,7 +44,7 @@
 * [1] “Key words for use in RFCs to Indicate Requirement Levels.” [Online]. Available:datatracker.ietf.org/doc/html/rfc2119.
 * [2] “PCI Express® Base Specification Revision 6.0.” [Online]. Available: pcisig.com/pci-express-6.0-specification.
 * [3] “Advanced Configuration and Power Interface Specification 6.5.” [Online]. Available: uefi.org/specifications.
-* [4] “DeviceTree.” [Online]. Available: www.devicetree.org/.
+* [4] “DeviceTree.” [Online]. Available:www.devicetree.org
 * [5] “Embedded Base Boot Requirements Specification.” [Online]. Available: arm-software.github.io/ebbr/.
 * [6] “RISC-V Profile.” [Online]. Available: github.com/riscv/riscv-profiles.
 * [7] “RISC-V Supervisor Binary Interface Specification.” [Online]. Available: github.com/riscv-non-isa/riscv-sbi-doc.
