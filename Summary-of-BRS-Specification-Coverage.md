@@ -39,3 +39,26 @@
 |SMBIOS_130|A Processor Additional Information (Type 44) structure MUST be implemented.|	Uncovered	|	No test case covered	|	Add test case to FWTS|||||#[56](https://github.com/intel/rv-brs-test-suite/issues/56)|
 |SMBIOS_140|A Firmware Inventory Information (Type 45) structure SHOULD be implemented.|	Uncovered	|	No test case covered	|	Add test case to FWTS|||||#[56](https://github.com/intel/rv-brs-test-suite/issues/56)|
 |SMBIOS_150|A String Property (Type 46) structure SHOULD be implemented.|	Uncovered	|	No test case covered	|	Add test case to FWTS|||||#[56](https://github.com/intel/rv-brs-test-suite/issues/56)|
+
+### Bibliography
+* [1] “Key words for use in RFCs to Indicate Requirement Levels.” [Online]. Available:datatracker.ietf.org/doc/html/rfc2119.
+* [2] “PCI Express® Base Specification Revision 6.0.” [Online]. Available: pcisig.com/pci-express-6.0-specification.
+* [3] “Advanced Configuration and Power Interface Specification 6.5.” [Online]. Available: uefi.org/specifications.
+* [4] “DeviceTree.” [Online]. Available: www.devicetree.org/.
+* [5] “Embedded Base Boot Requirements Specification.” [Online]. Available: arm-software.github.io/ebbr/.
+* [6] “RISC-V Profile.” [Online]. Available: github.com/riscv/riscv-profiles.
+* [7] “RISC-V Supervisor Binary Interface Specification.” [Online]. Available: github.com/riscv-non-isa/riscv-sbi-doc.
+* [8] “System Management BIOS (SMBIOS) Reference Specification 3.7.0.” [Online]. Available:www.dmtf.org/standards/smbios.
+* [9] “Unified Extensible Firmware Interface Specification 2.10.” [Online]. Available: uefi.org/specifications.
+* [10] “RISC-V ‘stimecmp / vstimecmp’ Extension.” 2021, [Online]. Available: github.com/riscv/riscvtime-compare.
+* [11] “The RISC-V Advanced Interrupt Architecture.” 2023, [Online]. Available: github.com/riscv/riscv-aia.
+* [12] “RISC-V Indirect CSR Access (Smcsrind/Sscsrind).” 2023, [Online]. Available: github.com/riscv/riscv-indirect-csr-access.
+* [13] “RISC-V Supervisor Counter Delegation Specification (Smcdeleg/Ssccfg).” 2024, [Online].Available: github.com/riscv/riscv-smcdeleg-ssccfg.
+* [14] “SIG: Performance Analysis.” 2024, [Online]. Available: lists.riscv.org/g/sig-perf-analysis.
+* [15] “UEFI memory mitigations.” [Online]. Available: learn.microsoft.com/en-us/windowshardware/drivers/bringup/uefi-ca-memory-mitigation-requirements.
+* [16] “UEFI Platform Initialization Specification 1.9.” [Online]. Available: uefi.org/specifications.
+* [17] “TCG EFI Platform Specification.” [Online]. Available: trustedcomputinggroup.org/resource/tcgefi-platform-specification/.
+* [18] “PCI Firmware Specification Revision 3.3.” [Online]. Available: members.pcisig.com/wg/PCI-SIG/document/folder/862
+* [19] “Serial Port Console Redirection Table (SPCR).” [Online]. Available: learn.microsoft.com/en-us/windows-hardware/drivers/serports/serial-port-console-redirection-table.
+* [20] “RISC-V Functional Fixed Hardware Specification.” [Online]. Available: github.com/riscv-nonisa/riscv-acpi-ffh.
+* [21] “TCG ACPI Specification.” [Online]. Available: trustedcomputinggroup.org/resource/tcg-acpispecification/
